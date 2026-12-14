@@ -35,3 +35,13 @@
 - `src/`：程式碼與 CSS 資源
 - `pom.xml`：Maven 專案設定
 - `nbactions.xml`：NetBeans 執行設定
+
+## 六、程式檔案說明
+
+- `AppCalculator.java`：建立計算機介面及處理按鈕事件。
+- `Calculator.java`：負責加、減、乘、除的計算功能。
+
+## 七、作者
+
+- 系級：資管一乙
+- 姓名：林瑋晴
